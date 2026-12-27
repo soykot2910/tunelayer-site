@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://soykot2910.github.io/tunelayer-site/sitemap.xml
