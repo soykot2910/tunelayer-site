@@ -8,3 +8,5 @@ header strong{margin-right:auto}
 footer{border-top:1px solid var(--line);color:var(--soft)}
 h1{font-size:2rem;line-height:1.2}h2{font-size:1.25rem;margin-top:2rem}
 a{color:inherit;text-underline-offset:.2em}
+.download-wrap{margin:1.5rem 0}
+a.download{display:inline-block;padding:.7rem 1.15rem;border:1px solid var(--ink);text-decoration:none;font-weight:600}
