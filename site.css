@@ -119,6 +119,10 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .rates small{display:block;margin-top:5px;font-size:.875rem;font-weight:400;letter-spacing:0;color:#4A3800}
 .small-print{max-width:62em;margin:22px 0 0;font-size:.9375rem;color:var(--quiet)}
 
+/* Guides on the home page */
+.guides{padding-block:var(--gap);border-top:1px solid var(--line)}
+.guides .guide{margin:clamp(28px,4vw,48px) 0 0}
+
 /* Questions */
 .questions{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:32px clamp(32px,6vw,88px);padding-block:var(--gap);border-top:1px solid var(--line)}
 details{border-bottom:1px solid var(--line)}
@@ -150,12 +154,12 @@ details p{margin:0 0 22px;max-width:40em;color:var(--soft)}
 .try h1{font-size:clamp(2.75rem,6vw,4.75rem)}
 .guide{list-style:none;margin:0 0 32px;padding:0;border-top:1px solid var(--line)}
 .guide li{border-bottom:1px solid var(--line)}
-.guide button{display:grid;grid-template-columns:1fr auto;gap:2px 20px;align-items:center;width:100%;padding:18px 4px;text-align:left}
+.guide button,.guide a{display:grid;grid-template-columns:1fr auto;gap:2px 20px;align-items:center;width:100%;padding:18px 4px;text-align:left;text-decoration:none}
 .guide b{font-size:1.1875rem;letter-spacing:-.015em}
 .guide span{grid-row:2;color:var(--quiet);line-height:1.45}
 .guide svg{grid-area:1/2/3/3;width:22px;height:22px;fill:none;stroke:var(--amber);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s}
-.guide button:hover b{color:var(--amber)}
-.guide button:hover svg{transform:translateX(4px)}
+.guide :is(button,a):hover b{color:var(--amber)}
+.guide :is(button,a):hover svg{transform:translateX(4px)}
 .made{padding-block:0 var(--gap)}
 .made h2{font-size:clamp(1.75rem,3vw,2.5rem);letter-spacing:-.03em}
 .made p{max-width:44em;color:var(--soft)}
@@ -164,7 +168,12 @@ details p{margin:0 0 22px;max-width:40em;color:var(--soft)}
 .doc{max-width:46rem;margin:0 auto;padding:clamp(36px,6vw,72px) var(--gutter) var(--gap)}
 .doc h1{font-size:clamp(2.5rem,6vw,3.75rem);margin-bottom:28px}
 .doc h2{font-size:1.375rem;line-height:1.25;letter-spacing:-.015em;margin-top:2.25rem}
-.doc p{color:var(--soft)}
+.doc p,.doc li{color:var(--soft)}
+.doc ol,.doc ul{padding-left:1.4em}
+.doc li{margin-block:8px;padding-left:4px}
+.doc strong{color:var(--light)}
+article.doc{padding-top:0}
+article.doc h2:first-child{margin-top:0}
 
 @media(max-width:940px){
   .hero,.try{grid-template-columns:minmax(0,1fr);gap:44px}

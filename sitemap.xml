@@ -1,8 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://tunelayer-site.vercel.app/</loc></url>
-  <url><loc>https://tunelayer-site.vercel.app/try.html</loc></url>
-  <url><loc>https://tunelayer-site.vercel.app/support.html</loc></url>
-  <url><loc>https://tunelayer-site.vercel.app/privacy.html</loc></url>
-  <url><loc>https://tunelayer-site.vercel.app/terms.html</loc></url>
+  <url><loc>https://tunelayer-site.vercel.app/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://tunelayer-site.vercel.app/try.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://tunelayer-site.vercel.app/remove-background-noise-from-video-iphone.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://tunelayer-site.vercel.app/remove-wind-noise-from-video.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://tunelayer-site.vercel.app/remove-music-from-video-keep-voice.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://tunelayer-site.vercel.app/remove-silence-from-video.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://tunelayer-site.vercel.app/support.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://tunelayer-site.vercel.app/privacy.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://tunelayer-site.vercel.app/terms.html</loc><lastmod>2026-12-31</lastmod></url>
 </urlset>
