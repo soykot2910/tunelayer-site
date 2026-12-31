@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Try TuneLayer in your browser</title>
+  <meta name="description" content="Hear TuneLayer before you download it: turn down wind, cut pauses and split a voice from music on four samples. No account.">
+  <meta name="apple-itunes-app" content="app-id=6850709128">
+  <meta name="theme-color" content="#0B0A08">
+  <link rel="canonical" href="https://tunelayer-site.vercel.app/try.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TuneLayer">
+  <meta property="og:title" content="Try TuneLayer in your browser">
+  <meta property="og:description" content="Turn down wind, cut pauses and split a voice from music on four samples.">
+  <meta property="og:url" content="https://tunelayer-site.vercel.app/try.html">
+  <meta property="og:image" content="https://tunelayer-site.vercel.app/assets/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icon-180.png">
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="demo.css">
+  <script src="samples.js" defer></script>
+  <script src="demo.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap">
+  <a class="brand" href="./"><img src="logo.svg" alt="" width="27" height="29">TuneLayer</a>
+  <button class="menu-button" type="button" popovertarget="menu">Menu</button>
+  <nav id="menu" popover aria-label="Main">
+    <a href="try.html" aria-current="page">Try it</a>
+    <a href="./#how">How it works</a>
+    <a href="./#features">Features</a>
+    <a href="./#prices">Pricing</a>
+    <a href="support.html">Support</a>
+  </nav>
+  <a class="btn dim" href="https://apps.apple.com/us/app/tunelayer-ai-voice-cleaner/id6850709128">Get the app</a>
+</div></header>
+
+<main id="main">
+<div class="home-light">
+<section class="try wrap">
+  <div>
+    <h1>Hear it before you download it</h1>
+    <p class="lead">Turn your sound on and pick one. The phone works like the app, and what you change, you hear straight away.</p>
+    <ul class="guide">
+      <li><button type="button" data-demo="clean"><b>Turn down the wind</b><span>A voice at the seaside. Switch between Before and After.</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></li>
+      <li><button type="button" data-demo="cut"><b>Cut the pauses</b><span>The silence goes, and the video gets 3.5 seconds shorter.</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></li>
+      <li><button type="button" data-demo="song"><b>Split a voice from music</b><span>Hear only the voice, or only the music.</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></li>
+      <li><button type="button" data-demo="several"><b>Clean three in a row</b><span>Wind, a street and a loud hiss.</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></li>
+    </ul>
+    <p class="lead">Your own videos need the app, because the voice isolation is part of iOS.</p>
+    <div class="actions"><a class="btn main" href="https://apps.apple.com/us/app/tunelayer-ai-voice-cleaner/id6850709128">Download on the App Store</a></div>
+    <p class="status">Free to download. For iOS 17 and iPadOS 17 or later.</p>
+  </div>
+  <div class="stand">
+    <div class="phone" id="demo" role="group" aria-label="TuneLayer demo"><noscript><p>The demo needs JavaScript. You can read about the app on the <a href="./">home page</a>.</p></noscript></div>
+    <p class="hint" id="hint" aria-live="polite"></p>
+  </div>
+</section>
+</div>
+
+<section class="made wrap">
+  <h2>How this demo was made</h2>
+  <p>The app itself doesn’t run in a browser. We added noise or music to real voices, and TuneLayer’s own voice engine separated them beforehand. What you change here, you hear live. The noise and the music are generated, and the pictures are drawn.</p>
+  <p>The voices are public-domain recordings from <a href="https://librivox.org/">LibriVox</a>: Elizabeth Klett and Karen Savage reading “Pride and Prejudice”, and Nick Bulka reading “Walden”.</p>
+</section>
+</main>
+<footer class="site-footer"><div class="wrap">
+  <div>© 2026 Md Soykot</div>
+  <nav aria-label="Footer">
+    <ul><li>App</li><li><a href="try.html" aria-current="page">Try it</a></li><li><a href="./#features">Features</a></li><li><a href="./#prices">Pricing</a></li></ul>
+    <ul><li>Help</li><li><a href="support.html">Support</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="terms.html">Terms</a></li></ul>
+  </nav>
+</div></footer>
+</body>
+</html>

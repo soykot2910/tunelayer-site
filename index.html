@@ -3,19 +3,186 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>TuneLayer: AI Voice Cleaner</title>
-  <meta name="description" content="An iPhone app that turns down the noise behind a voice in a video, on the device.">
+  <title>TuneLayer: AI Voice Cleaner for iPhone and iPad</title>
+  <meta name="description" content="Turn down the noise behind your voice in a video. TuneLayer uses AI on your iPhone or iPad to separate the voice from the background. Try it in your browser.">
+  <meta name="apple-itunes-app" content="app-id=6850709128">
+  <meta name="theme-color" content="#0B0A08">
+  <link rel="canonical" href="https://tunelayer-site.vercel.app/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TuneLayer">
+  <meta property="og:title" content="TuneLayer: AI Voice Cleaner for iPhone and iPad">
+  <meta property="og:description" content="Turn down the noise behind your voice in a video. Try it in your browser.">
+  <meta property="og:url" content="https://tunelayer-site.vercel.app/">
+  <meta property="og:image" content="https://tunelayer-site.vercel.app/assets/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icon-180.png">
   <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="demo.css">
+  <script src="samples.js" defer></script>
+  <script src="demo.js" defer></script>
+  <script src="site.js" defer></script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"MobileApplication","name":"TuneLayer: AI Voice Cleaner","operatingSystem":"iOS 17 or later, iPadOS 17 or later","applicationCategory":"MultimediaApplication","url":"https://tunelayer-site.vercel.app/","installUrl":"https://apps.apple.com/us/app/tunelayer-ai-voice-cleaner/id6850709128","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+  </script>
 </head>
 <body>
-<header><strong><a href="index.html">TuneLayer</a></strong><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></header>
-<main>
-<h1>Less noise. Clearer voice.</h1>
-<p>TuneLayer is an iPhone app that turns down the noise behind a voice in a video. It splits the sound of a video or song into two parts, voice and background, and lets you set how loud each one is.</p>
-<p>The work happens on your iPhone. Your videos and songs are not uploaded, and there is no account.</p>
-<p>Requires iOS 17 or later.</p>
-<p>Questions? See <a href="support.html">Support</a>.</p>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap">
+  <a class="brand" href="./"><img src="logo.svg" alt="" width="27" height="29">TuneLayer</a>
+  <button class="menu-button" type="button" popovertarget="menu">Menu</button>
+  <nav id="menu" popover aria-label="Main">
+    <a href="try.html">Try it</a>
+    <a href="#how">How it works</a>
+    <a href="#features">Features</a>
+    <a href="#prices">Pricing</a>
+    <a href="support.html">Support</a>
+  </nav>
+  <a class="btn dim" href="https://apps.apple.com/us/app/tunelayer-ai-voice-cleaner/id6850709128">Get the app</a>
+</div></header>
+
+<main id="main">
+
+<div class="home-light">
+<section class="hero wrap">
+  <div>
+    <h1>Your voice, without the noise</h1>
+    <p class="lead">Turn down the wind, traffic and fans behind you in a video. TuneLayer uses AI on your iPhone or iPad to tell your voice from everything else.</p>
+    <div class="actions">
+      <a class="btn main" href="https://apps.apple.com/us/app/tunelayer-ai-voice-cleaner/id6850709128">Download on the App Store</a>
+      <button class="btn dim" type="button" data-demo="clean">Hear it on a sample</button>
+    </div>
+    <p class="status">Free to download. For iOS 17 and iPadOS 17 or later.</p>
+  </div>
+  <div class="stand">
+    <div class="phone" id="demo" role="group" aria-label="TuneLayer demo"><noscript><p>The demo needs JavaScript. The rest of this page works without it.</p></noscript></div>
+    <p class="hint" id="hint" aria-live="polite"></p>
+  </div>
+</section>
+</div>
+
+<section class="sound-strip wrap">
+  <h2>The wind goes down. The voice stays.</h2>
+  <canvas data-bars="clean" role="img" aria-label="The sound of the Seaside sample. In the first half grey noise surrounds the yellow voice. In the second half almost only the voice is left."></canvas>
+  <div class="ends" aria-hidden="true"><span>Before</span><span>After</span></div>
+  <div class="under">
+    <p>This is the Seaside sample, measured. Yellow is the voice, grey is the wind.</p>
+    <button class="btn dim" type="button" data-demo="clean">Open this sample</button>
+  </div>
+</section>
+
+<section class="steps" id="how"><div class="wrap">
+  <h2>Pick it, hear it, keep it</h2>
+  <ol>
+    <li><b>1</b><h3>Pick a video</h3><p>From Photos or Files. Pick several and TuneLayer cleans them in a row.</p></li>
+    <li><b>2</b><h3>Compare as it plays</h3><p>Switch between Before and After, and choose how much background to keep.</p></li>
+    <li><b>3</b><h3>Save it to Photos</h3><p>You get a new video with its new sound. Your original isn’t changed.</p></li>
+  </ol>
+</div></section>
+
+<section class="features wrap" id="features">
+  <h2>What you can do with it</h2>
+
+  <article class="feature">
+    <div><h3>Clean up a voice</h3>
+      <p>The AI splits the sound of a video into your voice and the background. Each one has its own slider, so you can keep a little of the sea or turn it right down.</p>
+      <a class="btn dim" href="try.html#clean">Try cleaning</a></div>
+    <div class="stage yellow"><div class="shot"><img src="assets/app-noise.webp" width="780" height="1695" loading="lazy" alt="The studio in TuneLayer: a beach video, its sound as yellow bars, a Before and After switch, and sliders for the background noise and the voice."></div></div>
+  </article>
+
+  <article class="feature">
+    <div><h3>Cut the pauses</h3>
+      <p>Shorten only the long silences, or every pause it finds. You can also split and remove pieces by hand, and put them back. In our Hills sample that saves 3.5 seconds.</p>
+      <a class="btn dim" href="try.html#cut">Try cutting pauses</a></div>
+    <div class="stage cream"><div class="shot"><img src="assets/app-cut.webp" width="780" height="1695" loading="lazy" alt="The cutting screen: three yellow pieces of a video stay, the pauses between them are dashed and removed."></div></div>
+  </article>
+
+  <article class="feature">
+    <div><h3>Split a song or recording</h3>
+      <p>Get the voice and everything else as two parts. Set how loud each one is, or listen to just one, then export a part or your own mix.</p>
+      <a class="btn dim" href="try.html#song">Try splitting</a></div>
+    <div class="stage red"><div class="shot"><img src="assets/app-editor.webp" width="780" height="1695" loading="lazy" alt="A demo song split into Voice and Background, each with its own level, and buttons for Everything, Voice only and No voice."></div></div>
+  </article>
+
+  <article class="feature">
+    <div><h3>Clean several in a row</h3>
+      <p>Tap the videos you want. TuneLayer cleans them one after another, and you open each one when they are ready.</p>
+      <a class="btn dim" href="try.html#several">Try three samples</a></div>
+    <div class="stage clay"><div class="shot"><img src="assets/app-several.webp" width="780" height="1695" loading="lazy" alt="The Home screen with three videos picked and a yellow button that says Clean 3 videos."></div></div>
+  </article>
+</section>
+
+<section class="ai wrap" id="ai">
+  <h2>What the AI does, and what it can’t</h2>
+  <dl>
+    <div><dt>It finds the voice</dt><dd>TuneLayer uses Apple’s AI voice isolation, which is built into iOS. It separates the person talking or singing from the wind, the street, a fan or the music.</dd></div>
+    <div><dt>You decide what stays</dt><dd>The AI gives you two parts. How loud each one is, and what gets saved, is up to you.</dd></div>
+    <div><dt>It works on your device</dt><dd>Your videos and songs are not uploaded, and there is no account. The <a href="privacy.html">privacy policy</a> says what Apple and RevenueCat get when you buy.</dd></div>
+    <div><dt>It isn’t perfect</dt><dd>Results depend on the recording. Some noise may remain and a voice may change. Your original video stays as it was.</dd></div>
+  </dl>
+</section>
+
+<section class="ipad wrap">
+  <div><h2>More room on iPad</h2>
+    <p>The same tools, with the sound across the whole width. TuneLayer runs on iPhone and iPad, and it is one download for both.</p></div>
+  <div class="slate"><img src="assets/app-ipad.webp" width="1240" height="1653" loading="lazy" alt="TuneLayer on iPad: the video above, and a wide panel with the sound, Before and After, noise level and pauses."></div>
+</section>
+
+<section class="prices wrap" id="prices">
+  <h2>Free, and Pro if you need more</h2>
+  <div class="plans">
+    <div class="plan">
+      <h3>Free</h3>
+      <p>Every tool, for up to 3 projects.</p>
+      <ul><li>Clean, cut and split</li><li>Save videos to Photos</li><li>M4A sound export at Standard quality</li></ul>
+      <a class="btn main" href="https://apps.apple.com/us/app/tunelayer-ai-voice-cleaner/id6850709128">Get the app free</a>
+    </div>
+    <div class="plan pro">
+      <h3>TuneLayer Pro</h3>
+      <p>Choose a subscription, or pay once.</p>
+      <dl class="rates">
+        <div><dt>Weekly</dt><dd>$0.99<small>a week</small></dd></div>
+        <div><dt>Monthly</dt><dd>$2.99<small>a month</small></dd></div>
+        <div><dt>Yearly</dt><dd>$14.99<small>a year</small></dd></div>
+        <div><dt>Lifetime</dt><dd>$29.99<small>once</small></dd></div>
+      </dl>
+      <ul><li>Unlimited projects</li><li>WAV export</li><li>High quality export</li></ul>
+      <a class="btn" href="https://apps.apple.com/us/app/tunelayer-ai-voice-cleaner/id6850709128">Get the app, then choose Pro</a>
+    </div>
+  </div>
+  <p class="small-print">US prices. The App Store shows the price in your currency. You buy Pro inside the app, with your Apple Account. Weekly, Monthly and Yearly renew automatically unless you cancel at least 24 hours before the period ends. You can cancel in your Apple Account settings. Lifetime doesn’t renew. See the <a href="terms.html">terms</a>.</p>
+</section>
+
+<section class="questions wrap" id="questions">
+  <h2>Good to know</h2>
+  <div>
+    <details><summary>Does it remove all the noise?</summary><p>Not always. It depends on the recording, and a very loud background can leave traces or change the voice a little. You can hear the result and compare it before you save.</p></details>
+    <details><summary>Is my video uploaded?</summary><p>No. It is processed on your iPhone or iPad. If the file is in iCloud, Apple may have to download it to your device first.</p></details>
+    <details><summary>Does it change my original video?</summary><p>No. TuneLayer works on a copy and saves a new video.</p></details>
+    <details><summary>Which files work?</summary><p>Videos and songs with sound, from 5 seconds to 15 minutes long.</p></details>
+    <details><summary>Can I get only the voice out of a song?</summary><p>Yes. Split the song, tap Voice only and export it. You need the right to use songs you didn’t make.</p></details>
+    <details><summary>Can I try my own video on this website?</summary><p>No. The voice isolation is part of iOS, so your own videos need the app. The <a href="try.html">samples here</a> were cleaned by the app’s own engine beforehand.</p></details>
+    <details><summary>Which devices does it run on?</summary><p>iPhone with iOS 17 or later, and iPad with iPadOS 17 or later. The app is in English.</p></details>
+  </div>
+</section>
+
+<section class="last"><div class="wrap">
+  <img src="logo.svg" alt="" width="92" height="99">
+  <h2>Less noise. Clearer voice.</h2>
+  <p>Take a video you gave up on because of the wind, and hear it again.</p>
+  <div class="actions">
+    <a class="btn main" href="https://apps.apple.com/us/app/tunelayer-ai-voice-cleaner/id6850709128">Download on the App Store</a>
+    <a class="btn dim" href="try.html">Try it in your browser</a>
+  </div>
+</div></section>
+
 </main>
-<footer>© 2026 Md Soykot</footer>
+<footer class="site-footer"><div class="wrap">
+  <div>© 2026 Md Soykot<p>The people and places in the pictures are drawn.</p></div>
+  <nav aria-label="Footer">
+    <ul><li>App</li><li><a href="try.html">Try it</a></li><li><a href="#features">Features</a></li><li><a href="#prices">Pricing</a></li></ul>
+    <ul><li>Help</li><li><a href="support.html">Support</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="terms.html">Terms</a></li></ul>
+  </nav>
+</div></footer>
 </body>
 </html>
